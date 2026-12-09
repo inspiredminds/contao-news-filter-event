@@ -43,6 +43,9 @@ class NewsFilterEvent extends Event
     ) {
     }
 
+    /** 
+     * @return list<int>
+     */
     public function getArchives(): array
     {
         return $this->archives;
